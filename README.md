@@ -1,80 +1,44 @@
-<a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/assets/hero-banner-dark.jpg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/assets/hero-banner-light.jpg" />
-    <img src="https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/assets/hero-banner-dark.jpg" alt="Wizstar Official GitHub" width="100%" />
-  </picture>
+<a href="https://wizstar.com">
+  <img src="assets/wizstar-brand-banner.jpg" alt="Wizstar AI — Official GitHub" width="100%" />
 </a>
 
 <div align="center">
 
-# ✨ Wizstar Official
+### **Wizstar AI — Tell the Agent what you want to create.**
 
-**Official GitHub Repository of [Wizstar](https://wizstar.com) — AI Video & Creative Studio**
+*Official GitHub of [**Wizstar**](https://wizstar.com) · All-in-One AI Video, Avatar & Creative Studio*
 
-*Wizstar（[wizstar.com](https://wizstar.com)）官方开源仓库主页 · 专注 AI 视频提示词画廊、创作者工作流与开源生态*
-
-[![Official Account](https://img.shields.io/badge/Official-Wizstar-7c3aed?style=for-the-badge)](https://wizstar.com)
-[![Kling 4.5 Studio](https://img.shields.io/badge/Try_Kling_4.5-Wizstar_Studio-f59e0b?style=for-the-badge)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
-[![Awesome Kling 4.5](https://img.shields.io/badge/Gallery-200%2B_Prompts-22c55e?style=for-the-badge)](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts)
+[![Website](https://img.shields.io/badge/Website-wizstar.com-7c3aed?style=for-the-badge)](https://wizstar.com)
+[![Studio](https://img.shields.io/badge/Launch-AI_Video_Studio-0ea5e9?style=for-the-badge)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+[![X](https://img.shields.io/badge/X-@WizstarAI-0f172a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/WizstarAI)
+[![YouTube](https://img.shields.io/badge/YouTube-@Wizstar__official-dc2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Wizstar_official)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VW2e4h2STn)
 
 </div>
 
 ---
 
-## 🚀 Flagship Open-Source Projects
-
-| Repository | Description | Highlights | Try Live |
-| :--- | :--- | :--- | :--- |
-| [**🎬 awesome-kling-4.5-prompts**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts) | Official curated gallery of **200+ creator-verified Kling 4.5 animation video prompts** across **13 art styles** | 45s multi-shot scripts · Auto-playing previews · EN / 中文 / 日本語 / 한국어 | [**⚡ Launch Kling 4.5 →**](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub) |
-
----
-
-## 🎨 Featured Animation Styles from Our Gallery
+### ✨ What We Build
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133264283098362262.webp" width="200" alt="2D Anime" />
-      </a><br />
-      <b>⚔️ 2D Anime (103)</b>
+    <td width="33%" valign="top">
+      <b>🎬 AI Video & Multi-Model Studio</b><br /><br />
+      Create cinematic videos in one workspace with <b>Wizstar R1</b>, <b>Kling 4.5 (45s)</b>, <b>HappyWan</b>, <b>Gemini Omni</b>, and 30+ leading video & image models — supporting Text-to-Video, Image-to-Video, and Reference-to-Video.
     </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.webp" width="200" alt="Chinese Ink Wash" />
-      </a><br />
-      <b>🖌️ Chinese Ink Wash (7)</b>
+    <td width="33%" valign="top">
+      <b>🧑‍💻 AI Avatars & Localization</b><br /><br />
+      Bring characters and brand ambassadors to life with <b>Wizstar A1</b> native avatars, natural lip-sync, talking photos, and multilingual AI video translation for global audiences.
     </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.webp" width="200" alt="Painterly" />
-      </a><br />
-      <b>🎨 Painterly (15)</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133161774132101134.webp" width="200" alt="Stylized 3D" />
-      </a><br />
-      <b>🧊 Stylized 3D (22)</b>
+    <td width="33%" valign="top">
+      <b>🤖 Creative AI Agents</b><br /><br />
+      Go from idea or product link to publish-ready video — automated storyboarding, script pacing, viral video recreation, and studio-grade visual workflows driven by AI agents.
     </td>
   </tr>
 </table>
 
 ---
 
-## 🌐 About Wizstar
+### 🌐 Open Source at Wizstar
 
-[**Wizstar**](https://wizstar.com) empowers creators, animators, and studios with next-generation AI video and visual generation workflows:
-
-- 🎬 **Kling 4.5 Image-to-Video & Text-to-Video** — Generate up to 45s multi-shot animations with start-frame style lock and native audio
-- 📚 **Open-Source Community Resources** — Verbatim creator-attributed prompt libraries, multi-shot script templates, and best-practice guides
-- 🤝 **Open Contributions** — Submit your Kling 4.5 scripts or share ideas via GitHub Issues
-
-<div align="center">
-
-**[🌐 Wizstar Official Website](https://wizstar.com)** •
-**[⚡ Launch Kling 4.5 Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)** •
-**[🎬 Explore 200+ Prompts](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts)**
-
-</div>
+Here we publish official open-source **curated model libraries, creative workflows, developer guides, and AI agent resources** for the global creator community. Explore our pinned repositories below 👇
