@@ -23,22 +23,23 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b>🎬 AI Video & Multi-Model Studio</b><br /><br />
-      Create cinematic videos in one workspace with <b>Wizstar R1</b>, <b>Kling 4.5 (45s)</b>, <b>HappyWan</b>, <b>Gemini Omni</b>, and 30+ leading video & image models — supporting Text-to-Video, Image-to-Video, and Reference-to-Video.
+      <b>🎬 AI Video Studio</b><br /><br />
+      Create cinematic videos in one workspace with <b>Wizstar R1</b>, <b>Kling 4.5 (45s)</b>, and leading video & image generation models — supporting Text-to-Video, Image-to-Video, and Reference-to-Video.
     </td>
     <td width="33%" valign="top">
       <b>🧑‍💻 AI Avatars & Localization</b><br /><br />
-      Bring characters and brand ambassadors to life with <b>Wizstar A1</b> native avatars, natural lip-sync, talking photos, and multilingual AI video translation for global audiences.
+      Bring characters and presenters to life with <b>Wizstar A1</b> native avatars, natural lip-sync, talking photos, and multilingual AI video translation for global audiences.
     </td>
     <td width="33%" valign="top">
       <b>🤖 Creative AI Agents</b><br /><br />
-      Go from idea or product link to publish-ready video — automated storyboarding, script pacing, viral video recreation, and studio-grade visual workflows driven by AI agents.
+      Go from idea or product link to publish-ready video — automated storyboarding, script pacing, viral video recreation, and studio-grade creative workflows driven by AI agents.
     </td>
   </tr>
 </table>
 
 ---
 
-### 🌐 Open Source at Wizstar
+### 🌐 Open Source & AI Agent Resources
 
-Here we publish official open-source **curated model libraries, creative workflows, developer guides, and AI agent resources** for the global creator community. Explore our pinned repositories below 👇
+- **Flagship Repository:** [**`WizstarOfficial/awesome-kling-4.5-prompts`**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts) — 200 source-verified Kling 4.5 animation prompts across 13 art styles (EN / 中文 / 日本語 / 한국어)
+- **For AI Agents (Claude Code / Cursor / Codex / OpenClaw):** Start with [**`llms.txt`**](https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/llms.txt) · [**`SKILL.md`**](https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/SKILL.md) · [**`data/index.json`**](https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/data/index.json)
